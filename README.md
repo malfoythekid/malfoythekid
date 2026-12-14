@@ -1,6 +1,6 @@
 # Hi, I'm Zaskia 👋
 
-An Information Systems student at **Universitas Brawijaya** with an interest in **Data** and **UI/UX Design**. I enjoy finding the story behind the numbers and shaping it into experiences that feel simple.
+An Information Systems student at **Universitas Brawijaya** with an interest in **Data** and **UI/UX Design**. 
 
 ## Featured Projects
 
